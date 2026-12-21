@@ -1,66 +1,66 @@
 {
   "events_coverage": {
     "gdelt": {
-      "events": 2590,
-      "input_days": 52,
-      "input_from": "2026-10-24",
-      "input_through": "2026-12-14",
-      "max_event_date": "2026-12-14",
-      "min_event_date": "2026-10-24"
+      "events": 1321,
+      "input_days": 28,
+      "input_from": "2026-11-23",
+      "input_through": "2026-12-20",
+      "max_event_date": "2026-12-20",
+      "min_event_date": "2026-11-23"
     },
     "heat": {
-      "from": "2026-10-24",
-      "to": "2026-12-14"
+      "from": "2026-11-23",
+      "to": "2026-12-20"
     },
     "reliefweb": {
-      "count": 252,
-      "fetched_at": "2026-12-15T08:48:57.295175+00:00",
-      "from": "2026-09-17",
-      "latest_publication": "2026-12-14",
+      "count": 260,
+      "fetched_at": "2026-12-21T20:21:55.676956+00:00",
+      "from": "2026-09-23",
+      "latest_publication": "2026-12-19",
       "refresh": "checked",
-      "to": "2026-12-15"
+      "to": "2026-12-21"
     },
     "ucdp": {
-      "events": 2328,
-      "max_event_date": "2026-10-31",
+      "events": 2456,
+      "max_event_date": "2026-11-30",
       "min_event_date": "2024-12-01",
-      "source_versions": "annual 26.1; candidate: 26.0.1, 26.0.2, 26.0.3, 26.0.4, 26.0.5, 26.0.6, 26.0.7, 26.0.8, 26.0.9, 26.0.10"
+      "source_versions": "annual 26.1; candidate: 26.0.1, 26.0.2, 26.0.3, 26.0.4, 26.0.5, 26.0.6, 26.0.7, 26.0.8, 26.0.9, 26.0.10, 26.0.11"
     }
   },
-  "events_release_sha256": "47905cbe74fed30b8dae6f5dd268a8112ea45b20ce3793f5b4a4c8e7852ee434",
+  "events_release_sha256": "d2f041fa18dd1b786db125557e3bfef05ffdfec792f1a864a2af3ad930265a23",
   "files": {
-    "Nigeria_Weekly_Brief_2026-11-30.pdf": {
-      "bytes": 6090263,
-      "sha256": "768624fbbbd45d5bbd34c512b0e24d8bf8b14eeb8f78e0e1d357dac1e2e817e1"
-    },
-    "archive-2026-11-23.html": {
-      "bytes": 6247,
-      "sha256": "4a3c588990f68a122f5164962cfd850b5a4fab74d738efc42a8fcca2cf982ff3"
+    "Nigeria_Weekly_Brief_2026-12-07.pdf": {
+      "bytes": 6307502,
+      "sha256": "5273789dd91690c780fa06c464d742b671e81b30a2e9301400056fc348f6c367"
     },
     "archive-2026-11-30.html": {
       "bytes": 6385,
       "sha256": "87190e3df593e1f12d258ff776d5023eeb569a6f63588c377f988f893abb405c"
     },
+    "archive-2026-12-07.html": {
+      "bytes": 6746,
+      "sha256": "afee7b07b631991a348338608b3096d9b6f85d902b2552cd09c9f07e410c1bb6"
+    },
     "index.html": {
-      "bytes": 6385,
-      "sha256": "87190e3df593e1f12d258ff776d5023eeb569a6f63588c377f988f893abb405c"
+      "bytes": 6746,
+      "sha256": "afee7b07b631991a348338608b3096d9b6f85d902b2552cd09c9f07e410c1bb6"
     },
     "latest.pdf": {
-      "bytes": 6090263,
-      "sha256": "768624fbbbd45d5bbd34c512b0e24d8bf8b14eeb8f78e0e1d357dac1e2e817e1"
+      "bytes": 6307502,
+      "sha256": "5273789dd91690c780fa06c464d742b671e81b30a2e9301400056fc348f6c367"
     },
-    "map-2026-12-15.png": {
-      "bytes": 3937167,
-      "sha256": "bd21b5c22cfd894ad14a4df93bdacb186d531fab0704d31b05f7ca7d9c863074"
+    "map-2026-12-21.png": {
+      "bytes": 4062699,
+      "sha256": "bc239a0599790229e95c3e8fa11122d6caeb651ebe638266a16e877cc829217e"
     }
   },
-  "issue_date": "2026-11-30",
-  "packet_sha256": "a1fbe94357dc8a9a6951dd6398c336600c4f99a3c486cfc56f33105baa86a322",
-  "publication_date": "2026-12-15",
+  "issue_date": "2026-12-07",
+  "packet_sha256": "f43bd8c7213875216a3a0997b8d68122b4b26d92698aa5c46aad5d256ed5cebd",
+  "publication_date": "2026-12-21",
   "reporting_window": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
-  "reviewed_at": "2026-12-15T10:48:03.223616+00:00",
+  "reviewed_at": "2026-12-21T21:40:16.667843+00:00",
   "schema_version": 1
 }
